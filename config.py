@@ -92,7 +92,7 @@ LOGS_DIR = "./results/logs"
 # ============================================================
 
 # 企业微信群机器人 Webhook 地址（留空则不发送通知）
-WECOM_WEBHOOK_URL = "6fcd16b0-b104-40f2-bb94-523320344ca2"
+WECOM_WEBHOOK_URL = "xxxxx"
 
 WECOM_ENABLE = True
 
