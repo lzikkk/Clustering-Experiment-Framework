@@ -32,7 +32,7 @@ exp/
 │   ├── dpc.py               # DPC 密度峰值聚类
 │   ├── dpcknn.py            # DPC-KNN 密度峰值聚类变体
 │   ├── sc.py                # SC 谱聚类（含自动参数调优）
-│   ├── gfdc.py              # GFDC XXX粒球快速密度聚类
+│   ├── gfdc.py              # GFDC 证据密度峰值聚类
 │   ├── rkmeans.py           # RKMeans 关系K均值聚类
 │   ├── rfkmeans.py          # RFKMeans 鲁棒模糊K均值聚类
 │   ├── ecm.py               # ECM 证据C均值聚类
